@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"
+     role="img" aria-label="cnc_trackexport">
+  <title>cnc_trackexport</title>
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3135"/>
+      <stop offset="0.52" stop-color="#1b1f22"/>
+      <stop offset="1" stop-color="#131618"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bdf3bd"/>
+      <stop offset="1" stop-color="#4ba85f"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="120" height="120" rx="27" fill="url(#plate)"/>
+  <rect x="5.5" y="5.5" width="117" height="117" rx="25.5" fill="none"
+        stroke="#3b4348" stroke-width="3"/>
+
+  <!-- the soundtrack, as a run of levels -->
+  <g fill="url(#wave)">
+    <rect x="22" y="48" width="7" height="24" rx="3.5"/>
+    <rect x="34" y="38" width="7" height="44" rx="3.5"/>
+    <rect x="46" y="28" width="7" height="64" rx="3.5"/>
+    <rect x="58" y="42" width="7" height="36" rx="3.5"/>
+    <rect x="70" y="33" width="7" height="54" rx="3.5"/>
+  </g>
+
+  <!-- leaving the archive: arrow into a tray -->
+  <g stroke="#dfe4e7" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M95 30 V62"/>
+    <path d="M84 52 L95 64 L106 52" stroke-linejoin="round"/>
+    <path d="M82 84 V94 H108 V84"/>
+  </g>
+</svg>

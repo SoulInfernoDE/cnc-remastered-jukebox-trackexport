@@ -1,6 +1,12 @@
-# cnc_trackexport
+<p align="center">
+  <img src="docs/logo.svg" width="128" alt="cnc_trackexport Logo">
+</p>
 
-*[English](README.md) · **Deutsch***
+<h1 align="center">cnc_trackexport</h1>
+
+<p align="center">
+  <a href="README.md">English</a> · <b>Deutsch</b>
+</p>
 
 Der komplette Soundtrack der **Command & Conquer Remastered Collection** als
 getaggte Dateien — mit Dateinamen, die Zeichen für Zeichen den Titeln
